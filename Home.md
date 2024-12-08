@@ -30,7 +30,7 @@ To set up the YouTube Video Analysis Chrome Extension, follow these steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/yt_extension.git
+   git clone https://github.com/codewithdark-git/yt_extension.git
    ```
 
 2. Navigate to the project directory:
@@ -75,6 +75,7 @@ We welcome contributions to the YouTube Video Analysis Chrome Extension! If you 
 
 ### Code of Conduct
 Please follow the project's code of conduct when you contribute.
+[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 
 ## License
 This project is licensed under the MIT License. See the LICENSE file for more details.
